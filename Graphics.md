@@ -1,6 +1,7 @@
 All graphics in the mod should follow certain standards. They are as follows:
 
 _File format:_ *.dds
+
 _File naming convention:_
 *Generally the name of the graphic should be the same as the thing itself. For example, tech art should have the same name as the tech itself. This follows for ideas, leaders, and similar.
 **"r56_tech_infantry_experiments_04"
@@ -9,10 +10,13 @@ _File naming convention:_
 **"r56_leader_SOV_steve_rogers"
 **"r56_idea_USA_rampant_capitalism"
 *Remember, the breakdown for a name is always "r56" _(mod prefix)_ type _(tech, idea, leader, etc.)_ category _( naval, country, flag, etc. )_ proper name _( stallion_riders, bob_bobson, etc. )_ and number if applicable, always double digit (01, 02, 03) Note that 00 is reserve for root nodes in tech and country trees. Always start at 01 unless it's a root. 
+
 _File sizes:_
 *Tech Icons: 68 x 68 ( 70 x 70 is the highest for the game currently without causing issues )
 *Equipment: 120 x 48 ( would like this higher )
-File Compression Format: DXT5. Use the Nvidia DDS plugin for best results, and always be sure to set it to the highest quality level compression.
+
+_File Compression Format:_ DXT5. Use the Nvidia DDS plugin for best results, and always be sure to set it to the highest quality level compression.
+
 _Tech folder structure:_ 
 *Techs are now in more discrete sub-folders than in vanilla. Please be aware of the new paths. For example, with infantry techs:
 **technologies > infantry
