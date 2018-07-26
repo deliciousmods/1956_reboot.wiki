@@ -1,6 +1,6 @@
 All graphics in the mod should follow certain standards. They are as follows:
 
-## **File format:**
+## File format:
 .dds
 
 ## **File naming conventions:**
