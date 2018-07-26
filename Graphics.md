@@ -1,8 +1,9 @@
 All graphics in the mod should follow certain standards. They are as follows:
 
-_File format:_ *.dds
+**File format: **
+*.dds
 
-_File naming convention:_
+**File naming conventions:**
 1. Generally the name of the graphic should be the same as the thing itself. For example, tech art should have the same name as the tech itself. This follows for ideas, leaders, and similar.
 "r56_tech_infantry_experiments_04"
 * "r56_tech_infantry_marines_01"
@@ -24,3 +25,9 @@ _Tech folder structure:_
 ** technologies > infantry > equipment > variants
 
 Other than that, please keep in mind that art should always be consistent. If some techs are numbered in a series, all of them should be or none at all. If you are working off of art from someone else, try to match the style as best as possible. Cloned art is fine so long as it is only temporary.
+
+***
+
+***
+
+***
