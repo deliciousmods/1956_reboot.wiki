@@ -4,6 +4,7 @@ All graphics in the mod should follow certain standards. They are as follows:
 .dds
 
 **File naming conventions:**  
+  
 **1.** The name of the gfx file should be the same as whatever it represents. For example, tech art should have the same name as the tech itself. For example:
  * `"r56_tech_infantry_paratroops_04"`
  * `"r56_tech_infantry_marines_01"`
@@ -19,7 +20,7 @@ All graphics in the mod should follow certain standards. They are as follows:
 * `name _( stallion_riders, bob_bobson, etc. )_` 
 * `If applicable, add a number. Use two digit places ( 01, 02, 03 ) Note that 00 is reserved for root nodes in tech and country trees. Always start at 01 unless it's a root.` 
 
-**File dimensions:**
+**File dimensions:**  
 * `Tech Icons: 68 x 68`
 * `Equipment: 120 x 48 ( this should probably be higher )`
 * `Other sizes will be recorded and added here later.`
@@ -27,7 +28,7 @@ All graphics in the mod should follow certain standards. They are as follows:
 **File Compression Format:** DXT5 
 **1.** Use the Nvidia DDS plugin for best results, and always be sure to set it to the highest quality level compression.
 
-**Tech folder structure:** 
+**Tech folder structure:**  
 **1.** Techs are now in more discrete sub-folders than in vanilla. Please be aware of the new paths. For example, with infantry techs:
 * `technologies > infantry`
 * `technologies > infantry > equipment`
