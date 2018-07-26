@@ -1,12 +1,12 @@
 All graphics in the mod should follow certain standards. They are as follows:
 
-## File format:
+**File format:**
 .dds
 
 ## **File naming conventions:**
 **1.** The name of the gfx file should be the same as whatever it represents. For example, tech art should have the same name as the tech itself. For example:
  * `"r56_tech_infantry_paratroops_04"`
- * "r56_tech_infantry_marines_01"
+ * <code>"r56_tech_infantry_marines_01"</code>
  * "r56_tech_naval_destroyer_04"
  * "r56_leader_SOV_steve_rogers"
  * "r56_idea_USA_rampant_capitalism"
