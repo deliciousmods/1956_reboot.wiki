@@ -8,8 +8,9 @@ All graphics in the mod should follow certain standards. They are as follows:
 * "r56_tech_infantry_experiments_04"
 * "r56_tech_infantry_marines_01"
 * "r56_tech_naval_destroyer_04"
-* "r56_leader_SOV_steve_rogers"
-* "r56_idea_USA_rampant_capitalism"
+* "r56_SOV_leader_steve_rogers"
+* "r56_USA_idea_rampant_capitalism"
+* "r56_event_news_hungry_again"
 2. Remember, the breakdown for a name is always:
 * r56 _(mod prefix)_ 
 * type _(tech, idea, leader, etc.)_ 
