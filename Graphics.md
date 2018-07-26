@@ -5,11 +5,11 @@ All graphics in the mod should follow certain standards. They are as follows:
 
 **File naming conventions:**
 1. The name of the gfx file should be the same as whatever it represents. For example, tech art should have the same name as the tech itself. For example:
-* "r56_tech_infantry_experiments_04"
+* "r56_tech_infantry_paratroops_04"
 * "r56_tech_infantry_marines_01"
 * "r56_tech_naval_destroyer_04"
-* "r56_SOV_leader_steve_rogers"
-* "r56_USA_idea_rampant_capitalism"
+* "r56_leader_SOV_steve_rogers"
+* "r56_idea_USA_rampant_capitalism"
 * "r56_event_news_hungry_again"
 2. Remember, the breakdown for a name is always:
 * r56 _(mod prefix)_ 
