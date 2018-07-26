@@ -2,7 +2,7 @@ All graphics in the mod should follow certain standards. They are as follows:
 
 **File format:**  
   
-.dds
+*`.dds`
 
 **File naming conventions:**  
   
@@ -28,18 +28,16 @@ All graphics in the mod should follow certain standards. They are as follows:
 
 **File Compression Format:**  
   
-DXT5  
+*`DXT5`  
   
 **1.** Use the Nvidia DDS plugin for best results, and always be sure to set it to the highest quality level compression.
   
+**Tech folder structure:**  
   
-**Tech folder structure:** 
-   
 **1.** Techs are now in more discrete sub-folders than in vanilla. Please be aware of the new paths. For example, with infantry techs:
 * `technologies > infantry`
 * `technologies > infantry > equipment`
 * `technologies > infantry > equipment > variants`
-  
   
 **Note:**  
   
