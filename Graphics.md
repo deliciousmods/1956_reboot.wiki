@@ -1,7 +1,7 @@
 All graphics in the mod should follow certain standards. They are as follows:
 
-**File format: **
-*.dds
+**File format:**
+.dds
 
 **File naming conventions:**
 1. The name of the gfx file should be the same as whatever it represents. For example, tech art should have the same name as the tech itself. For example:
