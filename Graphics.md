@@ -1,6 +1,7 @@
 All graphics in the mod should follow certain standards. They are as follows:
 
-**File format:**
+**File format:**  
+  
 .dds
 
 **File naming conventions:**  
@@ -25,17 +26,21 @@ All graphics in the mod should follow certain standards. They are as follows:
 * `Equipment: 120 x 48 ( this should probably be higher )`
 * `Other sizes will be recorded and added here later.`
 
-**File Compression Format:** DXT5  
+**File Compression Format:**  
+  
+DXT5  
   
 **1.** Use the Nvidia DDS plugin for best results, and always be sure to set it to the highest quality level compression.
-
+  
+  
 **Tech folder structure:** 
    
 **1.** Techs are now in more discrete sub-folders than in vanilla. Please be aware of the new paths. For example, with infantry techs:
 * `technologies > infantry`
 * `technologies > infantry > equipment`
 * `technologies > infantry > equipment > variants`
-
+  
+  
 **Note:**  
   
 Other than that, please keep in mind that art should always be consistent. If some techs are numbered in a series, all of them should be or none at all. If you are working off of art from someone else, try to match the style as best as possible. Cloned art is fine so long as it is only temporary. When in doubt refer to previously made art pieces that are known to follow the standards.
