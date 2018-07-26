@@ -31,5 +31,5 @@ All graphics in the mod should follow certain standards. They are as follows:
 * technologies > infantry > equipment
 * technologies > infantry > equipment > variants
 
-**Notes:** 
+**Note:** 
 Other than that, please keep in mind that art should always be consistent. If some techs are numbered in a series, all of them should be or none at all. If you are working off of art from someone else, try to match the style as best as possible. Cloned art is fine so long as it is only temporary. When in doubt refer to previously made art pieces that are known to follow the standards.
