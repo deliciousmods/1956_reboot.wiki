@@ -15,6 +15,7 @@ Names for all assets and code should follow these conventions:
   * cfl `( code flag )`
   * equip `( equipment )`
   * event `( events )`
+  * focus `( focuses )`
   * decision `( decision )`
   * idea `( ideas )`
   * flag `( graphic flag )`
