@@ -5,6 +5,8 @@ When coding files in the mod please refer to the following standards:
   * `#####-----> This is a comment for the top of the file <><> <><> <><> <><> <><>` 
   * `###---> This is a category comment for sections <><> <><> <><>`
   * `#-> This is a comment for individual items <><>`  
+  * `Single hash comments are fine for the lowest level of code`  
+
   
 * Comments should usually be attached to the code immediately beneath them so it's clear what it refers to, unless it's a file header or section comment.
 
