@@ -7,6 +7,10 @@ When coding files in the mod please refer to the following standards:
   * `#-> 1936 Infantry Guns <><> ( This is a comment for individual items )`
 * Comments should usually be attached to the code immediately beneath them so it's clear what it refers to, unless it's a file header or section comment.
 
+## Naming ## 
+
+* Please see the naming article: [naming](https://github.com/deliciousmods/1956_reboot/wiki/Naming)
+
 ## Formatting ##
 * Indent all code blocks for maximum readability. 
 * Add spaces between code sections, and double space between major elements
