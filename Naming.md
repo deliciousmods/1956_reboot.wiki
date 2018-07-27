@@ -12,12 +12,16 @@ Names for all assets and code should follow these conventions:
   * `If applicable, add a number. Use two digit places ( 01, 02, 03 ) Note that 00 is reserved for root nodes in tech and country trees. Always start at 01 unless it's a root.` 
   
 * Types are as follows:
+  * `cfl ( code flag )`
   * `equip ( equipment )`
+  * `event ( events )`
+  * `decision ( decision )`
   * `idea ( ideas )`
-  * `fl ( in-game code flag )`
+  * `flag ( graphic flag )`
   * `leader ( country leader or general )` 
   * `se ( scripted effect )`
   * `st ( scripted trigger )`
+  * There may be others yet to add here.
   * `tech ( technology )`
   * `var ( variable )`
-  * `_var_ ( variable )`
+  * ``
