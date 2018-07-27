@@ -12,7 +12,7 @@ When coding files in the mod please refer to the following standards:
 
 ## Naming ## 
 
-* Please see the naming article: [naming](https://github.com/deliciousmods/1956_reboot/wiki/Naming)
+* Please see the article: [naming](https://github.com/deliciousmods/1956_reboot/wiki/Naming)
 
 ## Formatting ##
 * Files must be encoded in UTF8 usually, and sometimes UTF8-Bom.
