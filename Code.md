@@ -14,9 +14,10 @@ When coding files in the mod please refer to the following standards:
 
 ## Formatting ##
 * Indent all code blocks for maximum readability. 
-* Add spaces between code sections, and double space between major elements
+* Add spaces between code sections, and double space between major elements.
 * Use 'Guide Files' for reference. These are marked as such in the header comments.
-
+* Be sure that the order of your elements matches the Guide Files. e.g. research_cost always comes before folder positioning in tech files.  
+  
 ## Examples ##
 * Bad Example
   * ![Bad Example](https://i.imgur.com/G6eKKdr.jpg)  
