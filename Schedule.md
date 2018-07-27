@@ -1,1 +1,0 @@
-This is where a detailed schedule should be kept.
