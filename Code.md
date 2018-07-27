@@ -13,6 +13,7 @@ When coding files in the mod please refer to the following standards:
 * Please see the naming article: [naming](https://github.com/deliciousmods/1956_reboot/wiki/Naming)
 
 ## Formatting ##
+* Files must be encoded in UTF8 usually, and sometimes UTF8-Bom.
 * Indent all code blocks for maximum readability. 
 * Add spaces between code sections, and double space between major elements.
 * Use 'Guide Files' for reference. These are marked as such in the header comments.
