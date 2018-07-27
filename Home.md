@@ -1,3 +1,1 @@
-1956_Reboot Wiki
-
-This is where all documentation should be kept regarding the mod overhaul.
+This is where all documentation should be kept regarding the mod overhaul. Please use the sidebar for navigation. 
