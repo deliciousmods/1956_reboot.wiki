@@ -19,4 +19,7 @@ When coding files in the mod please refer to the following standards:
 
 ## Examples ##
 * Bad Example
-  * ![Bad Example](https://i.imgur.com/G6eKKdr.jpg)
+  * ![Bad Example](https://i.imgur.com/G6eKKdr.jpg)  
+  
+* Good Example
+  * ![Good Example](https://i.imgur.com/xdRNyR9.jpg)
