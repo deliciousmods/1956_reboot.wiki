@@ -5,7 +5,7 @@ Names for all assets and code should follow these conventions:
   * `"r56_tech_infantry_paratroops_04"`
   
 * Remember, the breakdown for a name is always:
-  * `r56 (mod prefix)`
+  * r56 `(mod prefix)`
   * `type (tech, idea, leader, etc.)` 
   * `category ( naval, country, flag, etc. )` 
   * `name ( stallion_riders, bob_bobson, evie, starbucks, etc. )` 
