@@ -21,7 +21,7 @@ When coding files in the mod please refer to the following standards:
 
 ## Special File Rules ##
 * Localization files follow different rules than most others. 
-  * local files must always have l_english ( or whatever their language is ) at the end of the file name.
+  * Local files must always have l_english ( or whatever their language is ) at the end of the file name.
   * Must be encoded in UTF8-Bom
   * Normal spacing doesn't apply. Instead indents are done in single spaces to allow for collapsibility. 
   * ![](https://i.imgur.com/aL269Ci.jpg)
