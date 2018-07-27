@@ -1,7 +1,7 @@
 Names for all assets and code should follow these conventions:
 
 **Style Guide**
-* All names follow a certain order and generally look something like this:
+* All names generally look something like this:
   * `"r56_tech_infantry_paratroops_04"`
   
 * Remember, the breakdown for a name is always:
