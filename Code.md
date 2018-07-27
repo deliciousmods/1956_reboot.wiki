@@ -17,6 +17,13 @@ When coding files in the mod please refer to the following standards:
 * Add spaces between code sections, and double space between major elements.
 * Use 'Guide Files' for reference. These are marked as such in the header comments.
 * Be sure that the order of your elements matches the Guide Files. e.g. research_cost always comes before folder positioning in tech files.  
+
+## Special File Rules ##
+* Localization files follow different rules than most others. 
+  * local files must always have l_english ( or whatever their language is ) at the end of the file name.
+  * Must be encoded in UTF8-Bom
+  * Normal spacing doesn't apply. Instead indents are done in single spaces to allow for collapsibility. 
+  * ![](https://i.imgur.com/aL269Ci.jpg)
   
 ## Examples ##
 * Bad Example
