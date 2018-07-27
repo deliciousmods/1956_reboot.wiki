@@ -16,3 +16,6 @@ When coding files in the mod please refer to the following standards:
 * Indent all code blocks for maximum readability. 
 * Add spaces between code sections, and double space between major elements
 * Use 'Guide Files' for reference. These are marked as such in the header comments.
+
+## Examples ##
+* ![Bad Example](https://imgur.com/a/h3Ua1qS)
