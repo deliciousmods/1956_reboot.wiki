@@ -11,7 +11,7 @@ When coding files in the mod please refer to the following standards:
 * Add spaces between code sections, and double space between major elements
 * Use 'Guide Files' for reference. These are marked as such in the header comments.
 * Bad Example:
-`infantry_gear ={
+>`infantry_gear ={
 	start_year= 1938
 	research_cost= 1.5
 	folder= { name= infantry_folder 
@@ -21,4 +21,4 @@ When coding files in the mod please refer to the following standards:
     category_light_infantry ={ soft_attack =0.05 recon = 0.50}	
 	 on_research_complete ={ hidden_effect = {
 	set_variable ={ r56_var_techpoints_type = 1}
-	r56_se_techpoints_sort = yes} }}`
+	r56_se_techpoints_sort = yes} }}`>
