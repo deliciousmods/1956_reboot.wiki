@@ -21,7 +21,6 @@ Names for all assets and code should follow these conventions:
   * `leader ( country leader or general )` 
   * `se ( scripted effect )`
   * `st ( scripted trigger )`
-  * There may be others yet to add here.
   * `tech ( technology )`
   * `var ( variable )`
-  * ``
+  * `There may be others yet to add here.`
