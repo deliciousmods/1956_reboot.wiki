@@ -18,4 +18,4 @@ When coding files in the mod please refer to the following standards:
 * Use 'Guide Files' for reference. These are marked as such in the header comments.
 
 ## Examples ##
-* ![Bad Example](https://imgur.com/G6eKKdr)
+* ![Bad Example](https://i.imgur.com/G6eKKdr.jpg)
