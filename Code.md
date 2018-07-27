@@ -27,8 +27,8 @@ When coding files in the mod please refer to the following standards:
   * ![](https://i.imgur.com/aL269Ci.jpg)
   
 ## Examples ##
-* Bad Example
+* Bad Formatting
   * ![Bad Example](https://i.imgur.com/G6eKKdr.jpg)  
   
-* Good Example
+* Good Formatting
   * ![Good Example](https://i.imgur.com/xdRNyR9.jpg)
