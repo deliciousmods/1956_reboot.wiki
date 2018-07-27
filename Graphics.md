@@ -12,7 +12,7 @@ All graphics in the mod should follow certain standards. They are as follows:
  * `"r56_idea_USA_rampant_capitalism"`
  * `"r56_event_news_hungry_again"`
 
-**2.** See the naming article for more details.
+**2.** See the [naming](https://github.com/deliciousmods/1956_reboot/wiki/Naming) article for more details.
 
 **File dimensions:**  
 * `Tech Icons: 68 x 68`
