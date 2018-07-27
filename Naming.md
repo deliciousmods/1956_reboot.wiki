@@ -1,6 +1,6 @@
 Names for all assets and code should follow these conventions:
 
-**Naming**
+**Rules**
 * All names follow a certain order and generally look something like this:
   * `"r56_tech_infantry_paratroops_04"`
   
