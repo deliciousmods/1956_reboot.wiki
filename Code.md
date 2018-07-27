@@ -5,6 +5,7 @@ When coding files in the mod please refer to the following standards:
   * `#####-----> Infantry Techs by Greatexperiment <><> <><> <><> <><> <><> ( This is a comment for the top of the file )` 
   * `###---> Infantry Guns <><> <><> <><> ( This is a category comment for sections )`
   * `#-> 1936 Infantry Guns <><> ( This is a comment for individual items )`  
+  
 * Comments should usually be attached to the code immediately beneath them so it's clear what it refers to, unless it's a file header or section comment.
 
 ## Naming ## 
