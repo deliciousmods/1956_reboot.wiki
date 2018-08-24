@@ -36,5 +36,5 @@ When coding files in the mod please refer to the following standards:
 * Good Formatting
   * ![Good Example](https://i.imgur.com/xdRNyR9.jpg)
 
-## Additional Examples ##
+# Additional Examples #
 *Please refer to the individual [Guide Files](https://github.com/deliciousmods/1956_reboot/wiki/Guide-Files) found in the mod for further reference. 
