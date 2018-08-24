@@ -25,3 +25,5 @@ Names for all assets and code should follow these conventions:
   * tech `( technology )`
   * var `( variable )`
   * `There may be others yet to add here.`
+
+*Please refer to the individual [Guide Files](https://github.com/deliciousmods/1956_reboot/wiki/Guide-Files) found in the mod for further reference. 
