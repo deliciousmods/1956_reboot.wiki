@@ -19,7 +19,7 @@ All graphics in the mod should follow certain standards. They are as follows:
 * `Equipment: 120 x 48 ( this should probably be higher )`
 * `Other sizes will be recorded and added here later.`
 
-**File Compression Format:** `DXT5`  
+**File Compression Format:** `DXT5 for Focustree icons, and ideas. Compression for portraits is 8.8.8 RGB`  
   
 **1.** Use the Nvidia DDS plugin for best results, and always be sure to set it to the highest quality level compression.
   
