@@ -17,6 +17,7 @@ All graphics in the mod should follow certain standards. They are as follows:
 **File dimensions:**  
 * `Tech Icons: 68 x 68*`
 * `Equipment: 120 x 48* ( this should probably be higher )`
+* `Portraits: https://imgur.com/CVVyLzZ (use this as a base for all portraits, thanks.)
 * `Other sizes will be recorded and added here later.`
 
 **File Compression Format:** 
