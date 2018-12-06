@@ -26,7 +26,8 @@ When coding files in the mod please refer to the following standards:
 * Localization files follow different rules than most others. 
   * Local files must always have l_english ( or whatever their language is ) at the end of the file name.
   * Must be encoded in UTF8-Bom
-  * Normal spacing doesn't apply. Instead indents are done in tab spaces to allow for collapsibility. (ignore the image for now, use tabs instead!)
+  * Normal spacing doesn't apply. Instead indents are done in tab spaces to allow for collapsibility. 
+  * Insert category "placeholder" entries to collapse whole categories (like event locals)
   * ![](https://i.imgur.com/rghfNlQ.jpg)
   
 ## Examples ##
