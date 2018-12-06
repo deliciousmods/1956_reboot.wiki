@@ -10,7 +10,7 @@ _everything has a exception, these are just loose guidelines._
 
 * **attack_bonus_against**: Use carefully. Use in 5/10/15/25 intervals. **Do not go higher then 25%**
 
-* **civilian_factory_use**: **DO NOT USE EVER. DLC LOCKED.**
+* **civilian_factory_use**: DO NOT USE EVER. DLC LOCKED.
 
 * **defense_bonus_against**: Same as above
 
@@ -42,7 +42,7 @@ _everything has a exception, these are just loose guidelines._
 
 * **stability_factor**: Must not be given away to the point where the player can take as many stability debuffs as he wants without consequence. Most Countries shouldn't be near 90-100 early-mid (36-41) game. Late game this is acceptable. If your tree gives away lots of stability please lower the countries base stability to reflect this. 
 
-* **stability_weekly**: **Never attache to anything permanent!** Is used as a trade off tool!!! (example: -10 stability with a weekly stability factor that puts the stability but to it's original level then stops.)
+* **stability_weekly**: Never attache to anything permanent! Is used as a trade off tool!!! (example: -10 stability with a weekly stability factor that puts the stability but to it's original level then stops.)
 
 * **special_forces_cap**: Do not increase more then 50% 
 
