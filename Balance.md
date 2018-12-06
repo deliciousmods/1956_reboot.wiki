@@ -1,10 +1,6 @@
 # **Balance and Effects Guide Lines for Road to 56**
 
-By SpicyAlfredo
-
-_last updated 8/6/18_
-
-_everything has a exception, these are just loose guidelines._
+_everything has a exception, these are just loose guidelines_
 
 ## Modifiers quick overview
 
