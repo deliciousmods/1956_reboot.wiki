@@ -27,7 +27,7 @@ When coding files in the mod please refer to the following standards:
   * Local files must always have l_english ( or whatever their language is ) at the end of the file name.
   * Must be encoded in UTF8-Bom
   * Normal spacing doesn't apply. Instead indents are done in tab spaces to allow for collapsibility. (ignore the image for now, use tabs instead!)
-  * ![](https://i.imgur.com/aL269Ci.jpg)
+  * ![](https://i.imgur.com/rghfNlQ.jpg)
   
 ## Examples ##
 * Bad Formatting
