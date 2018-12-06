@@ -1,6 +1,4 @@
-# **Balance and Effects Guide Lines for Road to 56**
-
-_There are general guidelines, and everything has an exception_
+_There are general guidelines for modifiers and effects. Everything has an exception_
 
 ## Modifiers quick overview
 
