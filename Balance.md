@@ -1,6 +1,6 @@
 # **Balance and Effects Guide Lines for Road to 56**
 
-_everything has a exception, these are just loose guidelines_
+_There are general guidelines, and everything has an exception_
 
 ## Modifiers quick overview
 
@@ -56,4 +56,4 @@ _everything has a exception, these are just loose guidelines_
 
 * **war_support_weekly**: Used in same context as stability_weekly but less so. Avoid use when possible 
 
-* If you don't see something here, please add it!
+_If you don't see something here, please add it!_
