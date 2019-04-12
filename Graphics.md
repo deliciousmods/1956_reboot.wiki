@@ -31,7 +31,6 @@ All graphics in the mod should follow certain standards. They are as follows:
 **1.** Techs are now in more discrete sub-folders than in vanilla. Please be aware of the new paths. For example, with infantry techs:
 * `technologies > infantry`
 * `technologies > infantry > equipment`
-* `technologies > infantry > equipment > variants`
   
 **Note:**  
   
