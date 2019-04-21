@@ -5,8 +5,8 @@ If you modding any state anywhere, event, decision, focustree, no matter where, 
 > 	GER = { controls_state = 151} #Eastern Switzerland
 > }
 
-After the state related ending bracklet, hit a space, then # and the state name without typos.
-It is very important for future developement for use this format exactly.
+After the state related ending bracket, hit a space, then # and the state name without typos.
+It is very important for future development for use this format exactly.
 It cost you a few second, but if something goes wrong, tracking the error will be much easier.
 For example:
 
