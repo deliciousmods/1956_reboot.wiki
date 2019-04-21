@@ -13,5 +13,4 @@ available = {
 	GER = { controls_state = 3} # Switzerland
 	GER = { controls_state = 151} #Eastern Switzerland
 }
-
 This will cause that if somebody search for the #Switzerland references trough all the files will be miss yours because of the typo!
