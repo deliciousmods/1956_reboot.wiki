@@ -24,6 +24,10 @@ Names for all assets and code should follow these conventions:
   * st `( scripted trigger )`
   * tech `( technology )`
   * var `( variable )`
+  * t `(threat)` 
+  * tt `(tool tip)` 
+  * ghost `(use for ideas that are made for tooltip or show effect purposes)` 
+  * vanilla `(use as a means to have vanilla content not conflict with mod content)`  
   * `There may be others yet to add here.`
 
 *Please refer to the individual [Guide Files](https://github.com/deliciousmods/1956_reboot/wiki/Guide-Files) found in the mod for further reference. 
