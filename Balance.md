@@ -6,7 +6,7 @@ _There are general guidelines for modifiers and effects. Everything has an excep
 
 * **civilian_factory_use**: DO NOT USE EVER. DLC LOCKED.
 
-* **defense_bonus_against**: DO NOT USE EVER. DLC LOCKED.
+* **defense_bonus_against**: Use sparingly, and never against minors
 
 * **drift_defence_factor**: Free range.
 
